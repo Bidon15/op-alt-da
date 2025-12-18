@@ -3,6 +3,7 @@ module github.com/celestiaorg/op-alt-da
 go 1.25.1
 
 require (
+	github.com/Bidon15/popsigner/sdk-go v0.2.1-0.20251218185434-41919520ea04
 	github.com/BurntSushi/toml v1.5.0
 	github.com/aws/aws-sdk-go-v2 v1.39.6
 	github.com/aws/aws-sdk-go-v2/config v1.31.17
